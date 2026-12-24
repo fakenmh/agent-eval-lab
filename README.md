@@ -52,7 +52,7 @@ A demonstração imprime a decisão e a quantidade de chamadas à ferramenta sim
 | Erro ambíguo/timeout | Não tenta enviar cegamente |
 | Conversas diferentes | Mantém estados independentes |
 
-**Validação local:** 8 de 8 testes aprovados no Node.js 24.24.0. O workflow incluído configura testes no GitHub Actions para Node.js 22 e 24 quando publicado; a execução remota ainda não foi realizada.
+**Validação local:** 8 de 8 testes aprovados no Node.js 24.24.0. A primeira execução do [GitHub Actions](https://github.com/fakenmh/agent-eval-lab/actions/runs/51464257374) foi concluída com sucesso.
 
 ## Estrutura
 
